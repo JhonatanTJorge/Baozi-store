@@ -197,7 +197,7 @@ POST /clientes
 
 ```json
 {
-    "nome": "Jhonatan5232931",
+    "nome": "Cliente Exemplo",
     "clienteDesde": "2026-11-25"
 }
 ```
