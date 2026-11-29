@@ -272,7 +272,5 @@ podman stop baozi-store-mysql
 
 ## Autor
 
-**Jhonatan**
-
 Projeto acadêmico desenvolvido para a disciplina de Desenvolvimento Web Back-End — UNINTER, 2026.
 
